@@ -32,6 +32,8 @@ If the bar is attached to the taskbar, it can only move to screens that have a t
 
 ## Install
 
+> **Want to use it with Spotify?** First install Spotify from the official site, [spotify.com/download](https://www.spotify.com/download/windows/), and log in. The Microsoft Store version does not work. Details are in [Setting up Spotify](#setting-up-spotify).
+
 1. Download `TuneStrip_Setup.exe` from the **Releases** page and open it.
 2. Windows may show a blue "Windows protected your PC" window, because the file has no paid signature. Press **More info**, then **Run anyway**.
 3. Choose where you listen to music and press **Install**.
@@ -135,6 +137,8 @@ TuneStrip is an independent project. It is not made, approved or sponsored by Sp
 Если полоска закреплена на панели задач, она переходит только на экраны, где эта панель есть. Включается это в Windows: **Параметры → Персонализация → Панель задач → Поведение панели задач → Показывать мою панель задач на всех дисплеях**.
 
 ## Как установить
+
+> **Хочешь слушать через Spotify?** Сначала установи Spotify с официального сайта [spotify.com/download](https://www.spotify.com/download/windows/) и войди в аккаунт. Версия из Microsoft Store не подходит. Подробнее в разделе [«Как подключить Spotify»](#как-подключить-spotify).
 
 1. Скачай `TuneStrip_Setup.exe` на странице **Releases** и открой.
 2. Windows может показать синее окно «Защитила ваш компьютер», потому что у файла нет платной подписи. Нажми **Подробнее**, затем **Выполнить в любом случае**.
